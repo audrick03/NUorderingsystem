@@ -1,6 +1,8 @@
 package com.example.nuorderingsystem;
 
+import android.content.Intent;
 import android.os.Bundle;
+import android.view.View;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -21,4 +23,10 @@ public class Summary extends AppCompatActivity {
             return insets;
         });
     }
+
+    public void toConfirm(View v) {
+        Intent dashboard = new Intent(Summary.this, Confirmation.class);
+        startActivity(dashboard);
+    }
+
 }

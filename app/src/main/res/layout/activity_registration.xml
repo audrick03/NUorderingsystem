@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Registration">
+
+    <TextView
+        android:id="@+id/titleRegistration"
+        android:layout_width="412dp"
+        android:layout_height="76dp"
+        android:background="#05175B"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:text="Registration"
+        android:textAlignment="center"
+        android:textColor="#FAFAFA"
+        android:textSize="34sp"
+        tools:layout_editor_absoluteX="-1dp"
+        tools:layout_editor_absoluteY="20dp" />
+
+    <LinearLayout
+        android:id="@+id/linearLayoutRegistration"
+        android:layout_width="382dp"
+        android:layout_height="560dp"
+        android:layout_marginStart="13dp"
+        android:layout_marginEnd="16dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.766">
+
+        <EditText
+            android:id="@+id/nameRegistration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="#00FFFFFF"
+            android:ems="10"
+            android:hint="Full name"
+            android:inputType="text"
+            android:textSize="24sp" />
+
+        <EditText
+            android:id="@+id/addressRegistration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="#00FFFFFF"
+            android:ems="10"
+            android:hint="Address:"
+            android:inputType="textPostalAddress"
+            android:textSize="24sp" />
+
+        <EditText
+            android:id="@+id/emailRegistration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="#00FFFFFF"
+            android:ems="10"
+            android:hint="Email: "
+            android:inputType="textEmailAddress"
+            android:textSize="24sp" />
+
+        <EditText
+            android:id="@+id/phoneNumberRegistration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="#00FFFFFF"
+            android:ems="10"
+            android:hint="Contact No."
+            android:inputType="phone"
+            android:textSize="24sp" />
+
+        <EditText
+            android:id="@+id/passwordRegistration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="#00FFFFFF"
+            android:ems="10"
+            android:hint="Password: "
+            android:inputType="textPassword"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/confirmationBtn"
+            android:layout_width="match_parent"
+            android:layout_height="62dp"
+            android:layout_marginTop="100dp"
+            android:backgroundTint="#05175B"
+            android:onClick="toProfile"
+            android:text="Register"
+            android:textSize="16sp"
+            app:cornerRadius="10dp"
+            app:shapeAppearance="@style/SizeOverlay.Material3Expressive.Button.IconButton.Medium.Narrow.Square" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

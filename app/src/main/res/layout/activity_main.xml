@@ -97,7 +97,7 @@
             android:layout_height="46dp"
             android:layout_margin="20dp"
             android:backgroundTint="#05175B"
-            android:onClick="toDashboard"
+            android:onClick="toDashbord"
             android:text="LOGIN" />
 
         <Button
@@ -109,6 +109,7 @@
             android:layout_marginTop="1dp"
             android:layout_marginEnd="20dp"
             android:backgroundTint="#9CECA81E"
+            android:onClick="toRegister"
             android:text="SIGN UP" />
 
     </LinearLayout>

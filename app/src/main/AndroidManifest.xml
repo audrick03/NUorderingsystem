@@ -29,6 +29,19 @@
             android:name=".Dashboard"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Registration"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Profile"
+            android:exported="false"
+            android:theme="@style/Theme.NUorderingsystem"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Confirmation"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>

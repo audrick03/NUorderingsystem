@@ -31,6 +31,11 @@ public class MainActivity extends AppCompatActivity {
         startActivity(dashboard);
     }
 
+    public void toRegister(View v) {
+        Intent register = new Intent(MainActivity.this, Registration.class);
+        startActivity(register);
+    }
+
 
 
 }
